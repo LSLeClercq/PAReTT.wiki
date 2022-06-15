@@ -1,9 +1,18 @@
 ![1355890 (1)](https://user-images.githubusercontent.com/85708751/173955554-e9711258-c552-4cfe-80d8-d2680331107d.png)
-# File formats 
-### The following formats are supported as input for PAReTT:
+# File formats
+### The following formats are supported as input or output for PAReTT:
+- Files (lists of species) need to be placed in the same directory (working directory) in which you are executing the code.
 
-.txt
+1. **'.txt'**
+A plain text file, normally tab delimited, that can contain a list of species in one column without any headings.
 
-.csv
+2. **'.csv'**
+A comma separated value file, usually used to write data that is in a table or data frame to a file that can be read as a table/spreadsheet. Usually has headers/labels for each column. Also serves as input for the **Validate Data** option.
 
-.nwk
+3. **'.jpg'**
+A picture file format used to store the graphic output from getting the **Evolutionary Timeline** for a species or the **Time Tree** for a list of species.
+
+4. **'.nwk'**
+Newick format used for phylogenetic trees, in this case a **Time Tree** where branch lengths represent the divergence times or time to a most recent common ancestor. This file is generated with the **Time Tree** option and can be read and viewed under the **Validate Data** option.
+   
+
