@@ -19,7 +19,7 @@ Choose one of the following options?
    q) Quit
 ----------------------------------------
 ```
-input is given as lower case '*','a','b','c','d','e','f', or 'q'
+input is given as lower case '*','a', 'b', 'c', 'd', 'e', 'f', or 'q'
 e.g.
 ```
 Choice: a
@@ -40,10 +40,17 @@ input is given as lower case 'i', 'l', or 'm' (return to main menu)
 <details><summary>i) Individual</summary>
 <p>
   
-- Takes an individual species as input to look up data availability e.g. *Passer montanus*
-  
-- Prints availability on screen
-  
+- Takes an individual species as input to look up data availability e.g. *Chrysococcyx caprius*
+
+e.g. 
+```
+Name: Chrysococcyx caprius
+```
+- Prints availability on screen in real time
+e.g.
+```
+Chrysococcyx caprius  Not Available
+```
 </p>
 </details>
 
@@ -51,11 +58,25 @@ input is given as lower case 'i', 'l', or 'm' (return to main menu)
 <p>
   
 - Takes a list of species as input in from a **.txt** input file e.g. **Species.txt**
+
+e.g.
+```
+Input file in .txt format: Species.txt
+```
   
-- Prints availability on screen
+- Prints availability on screen as real time monitoring
+
+e.g.
+```
+Setophaga ruticilla      Available                2022-06-16 15:58:27.073499
+Hirundo rustica          Available                2022-06-16 15:58:55.921913
+Setophaga striata        Available                2022-06-16 15:59:27.906028
+```
   
-- Provides option to save results to a file in **.csv** format e.g. **Availability.csv**
-  
+- Provides option to save results to a file in **.csv** format with two columns, indicating the 'Species' and 'TimeTree.Data' availability e.g. **Availability.csv**
+```
+File name (.csv): Available.csv
+```  
 e.g.
   |Species|TimeTree.Data|
   |---|---|
@@ -68,12 +89,32 @@ e.g.
 
 #### a) Get Divergence Times (pair)
 - Takes a pair of species as input to look up divergence times e.g. Taxon a: *Passer montanus*, Taxon b: *Halcyon senegalensis*
-- Prints divergence time of pair on screen
+```
+Taxon a: Passer montanus
+Taxon b: Halcyon senegalensis
+```
+- Prints divergence time in *Millions of Years Ago (MYA)* of pair on screen in real time
+```
+Passer montanus          Halcyon senegalensis     70   2022-06-16 16:05:52.046194
+```
 #### b) Get Divergence Times (batch)
 - Takes a list of species as input to look up divergence times from a **.txt** input file e.g. **Species.txt**
-- Prints divergence time of pair on screen
-- Provides option to save results to a file in **.csv** format e.g. **Output.csv**
+```
+Input file in .txt format: Species.txt
+```
+- Prints divergence time of pair on screen in MYA as real time monitoring
 
+e.g.
+```
+Setophaga ruticilla      Setophaga ruticilla      0    2022-06-16 16:08:59.721035
+Setophaga ruticilla      Hirundo rustica          35   2022-06-16 16:09:29.895971
+Setophaga ruticilla      Setophaga striata        3.52 2022-06-16 16:10:04.145198
+Setophaga ruticilla DONE!
+```
+- Provides option to save results to a file in **.csv** format e.g. **Output.csv**
+```
+File name (.csv): Output.csv
+```
 e.g.
  |Taxa1|Taxa2|Div.Time|
  |---|---|---|
@@ -104,15 +145,22 @@ input is given as lower case 'i', 'l', or 'm' (return to main menu)
 
 - Takes an individual species as input to look up evolutionary timeline e.g. *Passer montanus*
   
-- Downloads **.jpg** result
+- Downloads **.jpg** result as **name_timeline.jpg**
+
+
+![Passer montanus_timeline](https://user-images.githubusercontent.com/85708751/174090540-09f1a9c0-b399-4a9a-b8b6-564f61ced863.jpg)
+
 </p>
 </details>
 <details><summary>l) List</summary>
 <p>
 
 - Takes a list of species as input in from a **.txt** input file e.g. **Species.txt**
+```
+Input file in .txt format: Species.txt
+```
   
-- Downloads **.jpg** result for each specie in list
+- Downloads **.jpg** result for each of the species in the list, as for individuals
 </p>
 </details>
 
