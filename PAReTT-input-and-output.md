@@ -180,16 +180,33 @@ input is given as lower case 't', 's', or 'm' (return to main menu)
 <p>
   
 - Takes the name for a taxon to get a time tree of all available species within the taxon e.g. *Saxicola*
+```
+Name: Saxicola
+```
+- Downloads the resulting time tree in the Newick format as **Name_species.nwk**
 </p>
 </details>
 <details><summary>s) Species list</summary>
 <p>
 
 - Takes a list of species as input in from a **.txt** input file to generate a time tree e.g. **Species.txt**
+```
+Input file in .txt format: Species.txt
+```
   
-- Downloads the resulting time tree in the Newick format
+- Downloads the resulting time tree in the Newick format as **Filename.nwk**
   
-- Stores replaced or missing species to a **.txt** file e.g. **replacements.txt**
+- Stores replaced or missing species to a **.txt** file e.g. **Unresolved_names.txt**
+
+e.g.
+```
+Calandrella cheleensis (replaced with Alauda gulgula)
+Muscicapa striata (replaced with Muscicapa ruficauda)
+Sialia mexicana (no substitute found)
+Passer italiae (no substitute found)
+Sialia currucoides (no substitute found)
+Saxicola rubicola (no substitute found)
+```
 </p>
 </details>
 
@@ -269,6 +286,39 @@ input is given as lower case 'a', 'b', 'c', or 'm' (return to main menu)
 <p>
   
 - Takes a newick tree as input and renders a basic display of tree topology
+
+e.g.
+```
+Input tree file in .nwk format: Species.nwk
+                                                        ___ Setophaga_striata
+  _____________________________________________________|
+_|                                                     |___ Setophaga_ruticilla
+ |
+ |_________________________________________________________ Hirundo_rustica
+```
+or
+```
+Input tree file in .nwk format: Saxicola_species.nwk
+                           _______________________________ Saxicola_ferreus
+  ________________________|
+ |                        |_______________________________ Saxicola_jerdoni
+ |
+ |           _____________________________________________ Saxicola_insignis
+ |         _|
+_|        | |_____________________________________________ Saxicola_caprata
+ |        |
+ |        |                                    ___________ Saxicola_torquatus
+ |        |                      _____________|
+ |        |              _______|             |___________ Saxicola_dacotiae
+ |        |             |       |
+ |________|_____________|       |_________________________ Saxicola_tectes
+          |             |
+          |             |_________________________________ Saxicola_leucurus
+          |
+          |              ________________________________ Saxicola_maurus
+          |_____________|
+                        |________________________________ Saxicola_rubetra
+```
 </p>
 </details>
 
