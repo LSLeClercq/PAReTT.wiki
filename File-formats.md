@@ -2,9 +2,15 @@
 # File formats
 ### The following formats are supported as input or output for PAReTT:
 - Files (lists of species) need to be placed in the same directory (working directory) in which you are executing the code.
+- Although it is recommended to add the file extension when specifying input, PAReTT is able to handle just a name as input proved the file is in the correct format
 
 1. **'.txt'**
-A plain text file, normally tab delimited, that can contain a list of species in one column without any headings.
+
+INPUT:
+>A plain text file, normally tab delimited, that can contain a list of species in one column without any headings.
+
+OUTPUT:
+>A plain text file is written as output from generating a Time Tree from a list of species in the event that any names were replaced or omitted.
 
 2. **'.csv'**
 A comma separated value file, usually used to write data that is in a table or data frame to a file that can be read as a table/spreadsheet. Usually has headers/labels for each column. Also serves as input for the **Validate Data** option.
