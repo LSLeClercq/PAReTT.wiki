@@ -5,3 +5,6 @@
 ## Welcome to the PAReTT wiki!
 
 Here you will find more detailed information on how to install and use PAReTT as well as the complete list of dependencies, requirements, and file formats
+
+
+![Figure 1](https://user-images.githubusercontent.com/85708751/176285603-4d9476ef-e09f-49ba-8684-0d4f2f435e34.jpg)
