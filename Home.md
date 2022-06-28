@@ -1,5 +1,5 @@
 ![PAReTT Logo](https://user-images.githubusercontent.com/85708751/175166450-d3e26dd5-d40b-4a17-a7f0-b71356dd4a9c.png)
-![image](https://user-images.githubusercontent.com/85708751/176173618-d35be26a-5cd4-42aa-a87c-42e013ec7d20.png)
+![image](https://user-images.githubusercontent.com/85708751/176173618-d35be26a-5cd4-42aa-a87c-42e013ec7d20.png)<img align="right" src="https://user-images.githubusercontent.com/85708751/176286890-15060001-79ba-4035-a815-e8cf821cec86.png">
 
 
 ## Welcome to the PAReTT wiki!
