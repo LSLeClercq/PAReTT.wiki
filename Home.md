@@ -3,6 +3,7 @@
 
 
 ## Welcome to the PAReTT wiki!
+![Language](https://img.shields.io/badge/Language-Python-yellow)  ![Version](https://img.shields.io/badge/Version-1.0.1-blue) ![Windows](https://img.shields.io/badge/OS-Windows-green) ![License](https://img.shields.io/badge/License-Apache_2.0-red)
 
 Here you will find more detailed information on how to install and use PAReTT as well as the complete list of dependencies, requirements, and file formats
 
