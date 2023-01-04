@@ -8,5 +8,6 @@
 Here you will find more detailed information on how to install and use PAReTT as well as the complete list of dependencies, requirements, and file formats
 
 
-![PAReTT](https://user-images.githubusercontent.com/85708751/184872652-37208323-8cde-4994-a660-421194e00f51.png)
+![Figure 2 - PAReTT](https://user-images.githubusercontent.com/85708751/210594547-3b6d80bd-5ddf-402c-bd74-b721da2ecf10.png)
+
 (image created in BioRender.com)
